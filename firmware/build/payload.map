@@ -1,0 +1,150 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .data          0x00000000        0x0 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss           0x00000000        0x0 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .comment       0x00000000       0x27 /tmp/cccoa5Tx.ltrans0.ltrans.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM_CODE         0x20000760         0x00000840         xrw
+STACK            0x20000fa0         0x00000060         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cc6xUrtq.o
+LOAD /tmp/cccoa5Tx.ltrans0.ltrans.o
+LOAD /tmp/ccr2hkAH.o
+LOAD /tmp/ccrqbaMq.o
+LOAD /tmp/ccZajV2h.o
+LOAD /tmp/ccjF5saW.o
+LOAD /tmp/ccvp3gWs.o
+LOAD /tmp/ccGIgRtS.o
+LOAD /tmp/ccX4QPCu.o
+
+.text           0x20000760      0x7a8
+ *(.text.Reset_Handler)
+ .text.Reset_Handler
+                0x20000760        0xc /tmp/cccoa5Tx.ltrans0.ltrans.o
+                0x20000760                Reset_Handler
+ *(.text*)
+ .text.cyus_enter_usb_recovery
+                0x2000076c       0x30 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .text.hid_ep1_init
+                0x2000079c       0x78 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .text.hid_ep1_send
+                0x20000814       0x54 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .text.delay    0x20000868       0x16 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ *fill*         0x2000087e        0x2 
+ .text.ep0_send_next
+                0x20000880       0x6c /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .text.ep0_ack_event
+                0x200008ec       0x24 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .text.InitializeRuntime
+                0x20000910      0x51c /tmp/cccoa5Tx.ltrans0.ltrans.o
+                0x20000910                InitializeRuntime
+ .text.memset   0x20000e2c       0x10 /tmp/cccoa5Tx.ltrans0.ltrans.o
+                0x20000e2c                memset
+ *(.rodata*)
+ .rodata.product
+                0x20000e3c        0x8 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.manufacturer
+                0x20000e44        0x8 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.lang   0x20000e4c        0x4 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.hid_text
+                0x20000e50       0x25 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ *fill*         0x20000e75        0x3 
+ .rodata.CSWTCH.2
+                0x20000e78        0xc /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.signature
+                0x20000e84        0x4 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.zero_status
+                0x20000e88        0x2 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.cyus_configuration_descriptor
+                0x20000e8a       0x22 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.cyus_hid_descriptor
+                0x20000eac        0x9 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.cyus_hid_report_descriptor
+                0x20000eb5       0x3f /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .rodata.cyus_device_descriptor
+                0x20000ef4       0x12 /tmp/cccoa5Tx.ltrans0.ltrans.o
+                0x20000f08                        . = ALIGN (0x4)
+ *fill*         0x20000f06        0x2 
+
+.glue_7         0x20000f08        0x0
+ .glue_7        0x20000f08        0x0 linker stubs
+
+.glue_7t        0x20000f08        0x0
+ .glue_7t       0x20000f08        0x0 linker stubs
+
+.vfp11_veneer   0x20000f08        0x0
+ .vfp11_veneer  0x20000f08        0x0 linker stubs
+
+.v4_bx          0x20000f08        0x0
+ .v4_bx         0x20000f08        0x0 linker stubs
+
+.iplt           0x20000f08        0x0
+ .iplt          0x20000f08        0x0 /tmp/cccoa5Tx.ltrans0.ltrans.o
+
+.rel.dyn        0x20000f08        0x0
+ .rel.iplt      0x20000f08        0x0 /tmp/cccoa5Tx.ltrans0.ltrans.o
+
+.data           0x20000f08        0x0
+                0x20000f08                        __data_start__ = .
+ *(.data*)
+                0x20000f08                        . = ALIGN (0x4)
+                0x20000f08                        __data_end__ = .
+                0x20000f08                        __data_load__ = LOADADDR (.data)
+
+.igot.plt       0x20000f08        0x0
+ .igot.plt      0x20000f08        0x0 /tmp/cccoa5Tx.ltrans0.ltrans.o
+
+.bss            0x20000f08       0x14
+                0x20000f08                        __bss_start__ = .
+ *(.bss*)
+ .bss.hid_toggle
+                0x20000f08        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.hid_position
+                0x20000f09        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.hid_pressed
+                0x20000f0a        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ *fill*         0x20000f0b        0x1 
+ .bss.hid_ticks
+                0x20000f0c        0x4 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.hid_armed
+                0x20000f10        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.data_in_active
+                0x20000f11        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.recovery_after_status
+                0x20000f12        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.applied_address
+                0x20000f13        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.tx_toggle
+                0x20000f14        0x1 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ *fill*         0x20000f15        0x1 
+ .bss.tx_remaining
+                0x20000f16        0x2 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ .bss.tx_data   0x20000f18        0x4 /tmp/cccoa5Tx.ltrans0.ltrans.o
+ *(COMMON)
+                0x20000f1c                        . = ALIGN (0x4)
+                0x20000f1c                        __bss_end__ = .
+
+.stack          0x20000fa0        0x0
+                0x20001000                        __stack_top__ = (ORIGIN (STACK) + LENGTH (STACK))
+
+/DISCARD/
+ *(.comment*)
+ *(.note*)
+ *(.ARM.exidx*)
+ *(.ARM.extab*)
+                0x00000001                        ASSERT ((__bss_end__ <= (ORIGIN (RAM_CODE) + LENGTH (RAM_CODE))), payload exceeds safe window)
+OUTPUT(build/payload.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2a
+ .ARM.attributes
+                0x00000000       0x2a /tmp/cccoa5Tx.ltrans0.ltrans.o

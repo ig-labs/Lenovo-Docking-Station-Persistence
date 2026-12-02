@@ -1,0 +1,40 @@
+#include "cyus/usb.h"
+
+const uint8_t cyus_device_descriptor[] = {
+    18, 1, 0x00, 0x02, 0, 0, 0, 8,
+    0xad, 0xde, 0xef, 0xbe, 0x00, 0x01, 1, 2, 0, 1
+};
+const uint16_t cyus_device_descriptor_size = sizeof cyus_device_descriptor;
+
+const uint8_t cyus_configuration_descriptor[] = {
+    9, 2, 34, 0, 1, 1, 0, 0x80, 50,
+    9, 4, 0, 0, 1, 3, 1, 1, 0,
+    9, 0x21, 0x11, 0x01, 0, 1, 0x22, 63, 0,
+    7, 5, 0x81, 3, 8, 0, 10
+};
+const uint16_t cyus_configuration_descriptor_size = sizeof cyus_configuration_descriptor;
+
+const uint8_t cyus_hid_descriptor[] = {9, 0x21, 0x11, 0x01, 0, 1, 0x22, 63, 0};
+const uint16_t cyus_hid_descriptor_size = sizeof cyus_hid_descriptor;
+const uint8_t cyus_hid_report_descriptor[] = {
+    0x05,0x01, 0x09,0x06, 0xa1,0x01, 0x05,0x07, 0x19,0xe0, 0x29,0xe7,
+    0x15,0x00, 0x25,0x01, 0x75,0x01, 0x95,0x08, 0x81,0x02,
+    0x95,0x01, 0x75,0x08, 0x81,0x01, 0x95,0x05, 0x75,0x01,
+    0x05,0x08, 0x19,0x01, 0x29,0x05, 0x91,0x02, 0x95,0x01,
+    0x75,0x03, 0x91,0x01, 0x95,0x06, 0x75,0x08, 0x15,0x00,
+    0x25,0x65, 0x05,0x07, 0x19,0x00, 0x29,0x65, 0x81,0x00, 0xc0
+};
+const uint16_t cyus_hid_report_descriptor_size = sizeof cyus_hid_report_descriptor;
+
+static const uint8_t lang[] = { 4, 3, 0x09, 0x04 };
+static const uint8_t manufacturer[] = { 8, 3, 'P',0,'O',0,'C',0 };
+static const uint8_t product[] = { 8, 3, 'P',0,'O',0,'C',0 };
+const uint8_t *cyus_string_descriptor(uint8_t index, uint16_t *length)
+{
+    const uint8_t *value = 0;
+    if (index == 0) value = lang;
+    else if (index == 1) value = manufacturer;
+    else if (index == 2) value = product;
+    *length = value ? value[0] : 0;
+    return value;
+}
